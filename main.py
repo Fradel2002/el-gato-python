@@ -5,6 +5,9 @@ from core.db import DataBase
 from settings.settings import Settings
 from views.dashboard import Dashboard
 from views.login import Login
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
 
 class Application(Tk):
     """Clase que ejecutará el juego "El Gato"."""
@@ -14,7 +17,7 @@ class Application(Tk):
 
         # Dependencias globales
         self.database = DataBase()
-        self.settings = Settings(self, "C:/Users/Francisco CP/OneDrive/Escritorio/ElGato/")
+        self.settings = Settings(self, BASE_DIR)
         self.player_controller = PlayerController(self.database)
         self.board_controller = BoardController()
 

@@ -3,7 +3,7 @@ from components.board import DisplayBoardComponent
 from components.button import LoginButtonComponent, ActionButtonComponent
 from components.card import CardSwitchComponent
 from components.label import Title, SubTitle
-from components.leyend import LeyendComponent
+from components.legend import LegendComponent
 
 
 class BaseToplevel(Toplevel):
@@ -180,7 +180,7 @@ class HistoryToplevel(BaseToplevel):
             self.settings.get_color("c5"): "Línea ganadora propia",
             self.settings.get_color("c4"): "Línea ganadora del oponente",
         }
-        legend = LeyendComponent(parent=self.frame_container_board, settings=self.settings, dict_data=legend_data)
+        legend = LegendComponent(parent=self.frame_container_board, settings=self.settings, dict_data=legend_data)
         legend.grid(row=0, column=0, sticky="ew")
 
         # Mostramos el tablero

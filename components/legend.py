@@ -1,9 +1,7 @@
 from tkinter import Frame, Label
-
 from components.label import SubTitle
 
-
-class LeyendComponent(Frame):
+class LegendComponent(Frame):
     def __init__(self, parent, settings, dict_data):
         super().__init__(parent)
         self.settings = settings
