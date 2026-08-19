@@ -17,7 +17,7 @@ class Application(Tk):
 
         # Dependencias globales
         self.database = DataBase()
-        self.settings = Settings(self, BASE_DIR)
+        self.settings = Settings(self, f"{BASE_DIR}/")
         self.player_controller = PlayerController(self.database)
         self.board_controller = BoardController()
 
